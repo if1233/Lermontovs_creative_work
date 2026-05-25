@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Творчество Лермонтова - Главная</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { background-color:#E6D5B8; font-family:'Segoe UI',Roboto,Georgia,sans-serif; line-height:1.5; padding:2rem 1rem; display:flex; justify-content:center; }
+        .container { max-width:1300px; width:100%; margin:0 auto;}
+        .site-title { text-align:center; margin-bottom:2rem; font-size:2.5rem; font-weight:600; color:#1f3b4c; text-shadow:2px 2px 6px rgba(0,0,0,0.3); }
+        .outer-frame { background:rgba(255,250,240,0.96); border-radius:48px; padding:32px 28px; margin-bottom:48px; box-shadow:0 20px 35px -12px rgba(0,0,0,0.4); border:1px solid rgba(255,245,215,0.8); }
+        .small-frames-grid { display:flex; flex-wrap:wrap; justify-content:center; gap:1.2rem; margin-bottom:2rem; }
+        .small-frame { background:#ffffff; border:2px solid #2c4c6e; border-radius:40px; padding:0.9rem 1.8rem; font-size:1.2rem; font-weight:600; text-align:center; color:#1f3b4c; transition:0.25s; cursor:pointer; text-decoration:none; display:inline-block; }
+        .small-frame:hover { transform:translateY(-4px); background:#eef4fa; border-color:#1e5a7d; }
+        .small-frame.active { background:#eef4fa; border-color:#1e5a7d; box-shadow:0 0 0 2px #f0d896; }
+        .long-frame { background:#ffffff; border:2px solid #2c4c6e; border-radius:60px; padding:1.2rem 1rem; text-align:center; font-size:1.8rem; font-weight:800; color:#1f3b4c; margin-top:10px; }
+        .text-image-row { display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; }
+        .text-block { flex:2; background:rgba(255,250,240,0.94); border-radius:32px; padding:1.8rem 2rem; box-shadow:0 12px 24px -12px rgba(0,0,0,0.35); }
+        .text-block p { font-size:1.05rem; color:#1e2f3a; margin-bottom:1rem; }
+        .image-block { flex:1.2; background:rgba(250,245,235,0.92); border-radius:32px; padding:1.2rem; text-align:center; }
+        .image-block img { max-width:100%; border-radius:24px; border:2px solid #cfdde6; }
+        .image-caption { margin-top:0.8rem; font-size:0.85rem; color:#2c4c66; font-style:italic; }
+
+        /* НОВЫЙ ФРЕЙМ С ГОРИЗОНТАЛЬНОЙ ПРОКРУТКОЙ */
+        .scroll-frame {
+            margin-top: 2.5rem;
+            background: rgba(255,250,240,0.96);
+            border-radius: 48px;
+            padding: 1.5rem;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.3);
+            border: 1px solid rgba(255,245,215,0.8);
+        }
+        .scroll-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #1f3b4c;
+            margin-bottom: 1rem;
+            padding-left: 0.5rem;
+        }
+        .scroll-container {
+            display: flex;
+            overflow-x: auto;
+            gap: 1.2rem;
+            padding-bottom: 0.8rem;
+            scroll-behavior: smooth;
+            cursor: grab;
+        }
+        .scroll-container::-webkit-scrollbar {
+            height: 8px;
+        }
+        .scroll-container::-webkit-scrollbar-track {
+            background: #dfd3bd;
+            border-radius: 10px;
+        }
+        .scroll-container::-webkit-scrollbar-thumb {
+            background: #8f7a5c;
+            border-radius: 10px;
+        }
+        .card {
+            flex: 0 0 280px;
+            background: #ffffff;
+            border-radius: 28px;
+            padding: 1.2rem;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            border: 1px solid #e2cfb0;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-6px);
+        }
+        .card h4 {
+            color: #2c4c6e;
+            margin-bottom: 0.6rem;
+            font-size: 1.2rem;
+        }
+        .card p {
+            color: #2e3b42;
+            font-size: 0.95rem;
+            line-height: 1.4;
+        }
+        .card small {
+            color: #7f6b4b;
+            display: block;
+            margin-top: 0.8rem;
+        }
+        @media (max-width: 780px) {
+            .card { flex: 0 0 240px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="site-title">Творчество Лермонтова</div>
+    <div class="outer-frame">
+        <div class="small-frames-grid">
+            <a href="poetry.html" class="small-frame">Поэзия</a>
+            <a href="biography.html" class="small-frame">Биография</a>
+            <a href="index.html" class="small-frame active">Главная</a>
+            <a href="prose.html" class="small-frame">Проза</a>
+            <a href="compare.html" class="small-frame">Сравнение</a>
+        </div>
+        <div class="long-frame">Михаил Юрьевич Лермонтов</div>
+    </div>
+    <div class="text-image-row">
+        <div class="text-block">
+            <p style="font-weight:600; font-size:1.25rem;">Главная страница</p>
+            <p>Добро пожаловать на сайт, посвящённый творчеству Михаила Юрьевича Лермонтова — великого русского поэта, прозаика и драматурга.</p>
+            <p>Здесь вы найдёте материалы о его поэзии, биографии, прозе, а также сравнительный анализ с другими авторами. Используйте навигацию в верхней части, чтобы перейти в нужный раздел.</p>
+            <p>Вы можете заменить этот текст на свой уникальный контент. А справа поместите портрет писателя или иллюстрацию.</p>
+        </div>
+        <div class="image-block">
+            <img src="3_str.jpg" alt="Лермонтов">
+        </div>
+    </div>
+
+    <!-- ЛИСТАЕМЫЙ ФРЕЙМ (горизонтальный скролл) -->
+    <div class="scroll-frame">
+        <div class="scroll-title">Листайте, чтобы узнать больше</div>
+        <div class="scroll-container">
+            <div class="card">
+                <h4>«Парус»</h4>
+                <p>«Белеет парус одинокий…» — одно из самых известных стихотворений, символ мятежной души поэта.</p>
+                <small>1832 г.</small>
+            </div>
+            <div class="card">
+                <h4>«Смерть поэта»</h4>
+                <p>Стихотворение, написанное на гибель Пушкина, принесло Лермонтову всенародную славу и ссылку на Кавказ.</p>
+                <small>1837 г.</small>
+            </div>
+            <div class="card">
+                <h4>«Герой нашего времени»</h4>
+                <p>Первый русский психологический роман. Главный герой — Григорий Печорин, «лишний человек».</p>
+                <small>1840 г.</small>
+            </div>
+            <div class="card">
+                <h4>Кавказ в жизни Лермонтова</h4>
+                <p>Поэт был сослан на Кавказ дважды. Эти поездки подарили ему яркие образы для поэм и живописных работ.</p>
+                <small>1837–1841</small>
+            </div>
+            <div class="card">
+                <h4>«Мцыри»</h4>
+                <p>Поэма о свободолюбивом юноше, который сбегает из монастыря, чтобы найти родину. «…и в час ночной, ужасный час, когда гроза вас пугала…»</p>
+                <small>1839 г.</small>
+            </div>
+            <div class="card">
+                <h4>Художественный талант</h4>
+                <p>Лермонтов был не только поэтом, но и замечательным художником-живописцем. Сохранилось более десятка его картин и рисунков.</p>
+                <small>акварель, масло</small>
+            </div>
+        </div>
+    </div>
+    <!-- Конец листаемого фрейма -->
+
+</div>
+</body>
+</html>

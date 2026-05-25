@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Творчество Лермонтова - Проза</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { background-color:#E6D5B8; font-family:'Segoe UI',Roboto,Georgia,sans-serif; line-height:1.5; padding:2rem 1rem; display:flex; justify-content:center; }
+        .container { max-width:1300px; width:100%; margin:0 auto; }
+        .site-title { text-align:center; margin-bottom:2rem; font-size:2.5rem; font-weight:600; color:#1f3b4c; text-shadow:2px 2px 6px rgba(0,0,0,0.3); }
+        .outer-frame { background:rgba(255,250,240,0.96); border-radius:48px; padding:32px 28px; margin-bottom:48px; box-shadow:0 20px 35px -12px rgba(0,0,0,0.4); border:1px solid rgba(255,245,215,0.8); }
+        .small-frames-grid { display:flex; flex-wrap:wrap; justify-content:center; gap:1.2rem; margin-bottom:2rem; }
+        .small-frame { background:#ffffff; border:2px solid #2c4c6e; border-radius:40px; padding:0.9rem 1.8rem; font-size:1.2rem; font-weight:600; text-align:center; color:#1f3b4c; transition:0.25s; cursor:pointer; text-decoration:none; display:inline-block; }
+        .small-frame:hover { transform:translateY(-4px); background:#eef4fa; border-color:#1e5a7d; }
+        .small-frame.active { background:#eef4fa; border-color:#1e5a7d; box-shadow:0 0 0 2px #f0d896; }
+        .long-frame { background:#ffffff; border:2px solid #2c4c6e; border-radius:60px; padding:1.2rem 1rem; text-align:center; font-size:1.8rem; font-weight:800; color:#1f3b4c; margin-top:10px; }
+        .text-image-row { display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; }
+        .text-block { flex:2; background:rgba(255,250,240,0.94); border-radius:32px; padding:1.8rem 2rem; box-shadow:0 12px 24px -12px rgba(0,0,0,0.35); }
+        .text-block p { font-size:1.05rem; color:#1e2f3a; margin-bottom:1rem; }
+        .image-block { flex:1.2; background:rgba(250,245,235,0.92); border-radius:32px; padding:1.2rem; text-align:center; }
+        .image-block img { max-width:100%; border-radius:24px; border:2px solid #cfdde6; }
+        .image-caption { margin-top:0.8rem; font-size:0.85rem; color:#2c4c66; font-style:italic; }
+        @media (max-width:780px) { .small-frame { padding:0.5rem 1.2rem; font-size:1rem; } .long-frame { font-size:1.3rem; } .text-image-row { flex-direction:column; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="site-title">Творчество Лермонтова</div>
+    <div class="outer-frame">
+        <div class="small-frames-grid">
+            <a href="poetry.html" class="small-frame">Поэзия</a>
+            <a href="biography.html" class="small-frame">Биография</a>
+            <a href="index.html" class="small-frame">Главная</a>
+            <a href="prose.html" class="small-frame active">Проза</a>
+            <a href="compare.html" class="small-frame">Сравнение</a>
+        </div>
+        <div class="long-frame">Михаил Юрьевич Лермонтов</div>
+    </div>
+
+    <div class="text-image-row">
+        <div class="text-block">
+            <p style="font-weight:600; font-size:1.25rem;">Прозаические произведения</p>
+            <p>Вершина прозы Лермонтова — роман «Герой нашего времени» (1840). Он стал первым русским психологическим романом и открыл галерею «лишних людей». Образ Печорина, исповедь разочарованного героя, глубина анализа — всё это поставило книгу в ряд мировых шедевров.</p>
+            <p>Кроме того, Лермонтов написал незаконченные повести «Княгиня Лиговская», «Штосс», драму «Маскарад». Здесь вы можете разместить свои заметки.</p>
+        </div>
+        <div class="image-block">
+            <img src="4_str.jpg" alt="Проза Лермонтова">
+        </div>
+    </div>
+</div>
+</body>
+</html>

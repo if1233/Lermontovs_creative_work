@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Творчество Лермонтова - Сравнение</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { background-color:#E6D5B8; font-family:'Segoe UI',Roboto,Georgia,sans-serif; line-height:1.5; padding:2rem 1rem; display:flex; justify-content:center; }
+        .container { max-width:1300px; width:100%; margin:0 auto; }
+        .site-title { text-align:center; margin-bottom:2rem; font-size:2.5rem; font-weight:600; color:#1f3b4c; text-shadow:2px 2px 6px rgba(0,0,0,0.3); }
+        .outer-frame { background:rgba(255,250,240,0.96); border-radius:48px; padding:32px 28px; margin-bottom:48px; box-shadow:0 20px 35px -12px rgba(0,0,0,0.4); border:1px solid rgba(255,245,215,0.8); }
+        .small-frames-grid { display:flex; flex-wrap:wrap; justify-content:center; gap:1.2rem; margin-bottom:2rem; }
+        .small-frame { background:#ffffff; border:2px solid #2c4c6e; border-radius:40px; padding:0.9rem 1.8rem; font-size:1.2rem; font-weight:600; text-align:center; color:#1f3b4c; transition:0.25s; cursor:pointer; text-decoration:none; display:inline-block; }
+        .small-frame:hover { transform:translateY(-4px); background:#eef4fa; border-color:#1e5a7d; }
+        .small-frame.active { background:#eef4fa; border-color:#1e5a7d; box-shadow:0 0 0 2px #f0d896; }
+        .long-frame { background:#ffffff; border:2px solid #2c4c6e; border-radius:60px; padding:1.2rem 1rem; text-align:center; font-size:1.8rem; font-weight:800; color:#1f3b4c; margin-top:10px; }
+        
+        .text-image-row { display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem; }
+        .text-block { flex:2; background:rgba(255,250,240,0.94); border-radius:32px; padding:1.8rem 2rem; box-shadow:0 12px 24px -12px rgba(0,0,0,0.35); }
+        .text-block p { font-size:1.05rem; color:#1e2f3a; margin-bottom:1rem; }
+        .image-block { flex:1.2; background:rgba(250,245,235,0.92); border-radius:32px; padding:1.2rem; text-align:center; }
+        .image-block img { max-width:100%; border-radius:24px; border:2px solid #cfdde6; }
+        .image-caption { margin-top:0.8rem; font-size:0.85rem; color:#2c4c66; font-style:italic; }
+        
+        /* Стили для викторины */
+        .quiz-section {
+            background: rgba(255,250,240,0.96);
+            border-radius: 32px;
+            padding: 1.8rem 2rem;
+            margin-top: 1rem;
+            box-shadow: 0 12px 24px -12px rgba(0,0,0,0.35);
+        }
+        .quiz-question {
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid #cfdde6;
+            padding-bottom: 1rem;
+        }
+        .quiz-question p {
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+            color: #1f3b4c;
+        }
+        .quiz-option {
+            display: block;
+            margin: 0.5rem 0;
+            padding: 0.4rem 0.8rem;
+            background: #fff;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: 0.2s;
+            border: 1px solid #b9cfdd;
+        }
+        .quiz-option:hover {
+            background: #eef4fa;
+        }
+        .quiz-option.correct-highlight {
+            background: #a5d6a5;
+            border-color: #2e7d32;
+        }
+        .quiz-option.wrong-highlight {
+            background: #ef9a9a;
+            border-color: #c62828;
+            text-decoration: line-through;
+        }
+        .feedback {
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        hr {
+            margin: 1rem 0;
+            border: 0;
+            height: 1px;
+            background: #cfdde6;
+        }
+        @media (max-width:780px) { .small-frame { padding:0.5rem 1.2rem; font-size:1rem; } .long-frame { font-size:1.3rem; } .text-image-row { flex-direction:column; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="site-title">Творчество Лермонтова</div>
+    <div class="outer-frame">
+        <div class="small-frames-grid">
+            <a href="poetry.html" class="small-frame">Поэзия</a>
+            <a href="biography.html" class="small-frame">Биография</a>
+            <a href="index.html" class="small-frame">Главная</a>
+            <a href="prose.html" class="small-frame">Проза</a>
+            <a href="compare.html" class="small-frame active">Сравнение</a>
+        </div>
+        <div class="long-frame">Михаил Юрьевич Лермонтов</div>
+    </div>
+
+    <div class="text-image-row">
+        <div class="text-block">
+            <p style="font-weight:600; font-size:1.25rem;">Лермонтов и другие поэты</p>
+            <p>Творчество Лермонтова часто сравнивают с <strong>Александром Пушкиным</strong> (традиция и новаторство), с <strong>Джорджем Байроном</strong> (романтический герой, мировое зло), с <strong>Фёдором Тютчевым</strong> (философская лирика). Лермонтов продолжил пушкинскую линию, но внёс беспощадную рефлексию и мрачный пафос.</p>
+            <p>Сопоставление «Героя нашего времени» с «Евгением Онегиным» — классическая тема. Также интересны параллели с поэзией Баратынского, ранним Достоевским. Лермонтов считается прямым предшественником русского психологического романа.</p>
+            <p><em>Викторина ниже проверит, насколько внимательно вы прочитали этот текст.</em></p>
+        </div>
+        <div class="image-block">
+            <img src="5_str.jpg" alt="Сравнение">
+        </div>
+    </div>
+
+    <!-- Викторина -->
+    <div class="quiz-section">
+        <h3 style="margin-bottom: 1rem; color:#1f3b4c;">Викторина по теме «Лермонтов и другие поэты»</h3>
+        <div id="quiz-container">
+            <!-- Вопросы будут добавлены через JS -->
+        </div>
+        <div id="quiz-result" style="margin-top: 1rem; font-weight: bold;"></div>
+    </div>
+</div>
+
+<script>
+    // Данные викторины: вопрос, варианты, правильный индекс (0-based), пояснение
+    const quizData = [
+        {
+            question: "С каким поэтом чаще всего сравнивают Лермонтова в контексте романтического героя и «мирового зла»?",
+            options: ["Александр Пушкин", "Джордж Байрон", "Фёдор Тютчев", "Евгений Баратынский"],
+            correct: 1,
+            explanation: "Правильно! Лермонтова часто сравнивают с Байроном из-за байронического героя — разочарованного, мятежного одиночки."
+        },
+        {
+            question: "Какое произведение Лермонтова сравнивают с пушкинским «Евгением Онегиным» как первый русский психологический роман?",
+            options: ["«Мцыри»", "«Демон»", "«Герой нашего времени»", "«Княгиня Лиговская»"],
+            correct: 2,
+            explanation: "Верно! «Герой нашего времени» — первый психологический роман в русской литературе, его главный герой Печорин — «лишний человек», как и Онегин."
+        },
+        {
+            question: "Кого Лермонтов считал своим прямым предшественником в русской поэзии, чью традицию он продолжил?",
+            options: ["Михаила Ломоносова", "Гавриила Державина", "Александра Пушкина", "Василия Жуковского"],
+            correct: 2,
+            explanation: "Да, Лермонтов продолжил пушкинскую линию, но добавил трагическую рефлексию и мятежность."
+        }
+    ];
+
+    let userAnswers = [null, null, null]; // для хранения выбранных индексов
+
+    function renderQuiz() {
+        const container = document.getElementById('quiz-container');
+        container.innerHTML = '';
+        quizData.forEach((item, idx) => {
+            const qDiv = document.createElement('div');
+            qDiv.className = 'quiz-question';
+            qDiv.innerHTML = `<p>${idx+1}. ${item.question}</p>`;
+            item.options.forEach((opt, optIdx) => {
+                const optDiv = document.createElement('div');
+                optDiv.className = 'quiz-option';
+                optDiv.textContent = opt;
+                optDiv.dataset.qidx = idx;
+                optDiv.dataset.oidx = optIdx;
+                optDiv.addEventListener('click', () => handleAnswer(idx, optIdx));
+                qDiv.appendChild(optDiv);
+            });
+            const feedbackDiv = document.createElement('div');
+            feedbackDiv.className = 'feedback';
+            feedbackDiv.id = `feedback-${idx}`;
+            qDiv.appendChild(feedbackDiv);
+            container.appendChild(qDiv);
+        });
+    }
+
+    function handleAnswer(qIdx, selectedIdx) {
+        const isCorrect = (selectedIdx === quizData[qIdx].correct);
+        userAnswers[qIdx] = selectedIdx;
+        
+        // Получаем все варианты для этого вопроса
+        const qDiv = document.querySelectorAll('.quiz-question')[qIdx];
+        const optionsDivs = qDiv.querySelectorAll('.quiz-option');
+        const correctIdx = quizData[qIdx].correct;
+        
+        // Убираем предыдущие подсветки
+        optionsDivs.forEach(opt => {
+            opt.classList.remove('correct-highlight', 'wrong-highlight');
+        });
+        
+        // Подсвечиваем правильный ответ всегда зелёным
+        optionsDivs[correctIdx].classList.add('correct-highlight');
+        
+        // Если ответ пользователя неверный и не совпадает с правильным, подсвечиваем красным его ответ
+        if (!isCorrect) {
+            optionsDivs[selectedIdx].classList.add('wrong-highlight');
+        }
+        
+        // Выводим пояснение
+        const feedback = document.getElementById(`feedback-${qIdx}`);
+        if (isCorrect) {
+            feedback.innerHTML = `✅ Верно! ${quizData[qIdx].explanation}`;
+            feedback.style.color = "#2e7d32";
+        } else {
+            feedback.innerHTML = `❌ Неправильно. ${quizData[qIdx].explanation}`;
+            feedback.style.color = "#c62828";
+        }
+        
+        // Проверяем, все ли вопросы отвечены
+        let allAnswered = userAnswers.every(ans => ans !== null);
+        if (allAnswered) {
+            let correctCount = 0;
+            userAnswers.forEach((ans, i) => {
+                if (ans === quizData[i].correct) correctCount++;
+            });
+            const resultDiv = document.getElementById('quiz-result');
+            resultDiv.innerHTML = `Вы ответили правильно на ${correctCount} из ${quizData.length} вопросов. ${correctCount === quizData.length ? 'Отлично!' : 'Попробуйте ещё раз, перечитав текст.'}`;
+        } else {
+            document.getElementById('quiz-result').innerHTML = '';
+        }
+    }
+
+    renderQuiz();
+</script>
+</body>
+</html>
